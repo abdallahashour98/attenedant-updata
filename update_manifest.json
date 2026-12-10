@@ -1,14 +1,14 @@
 {
-  "latestVersion": "1.0.14",
-  "latestVersionCode": 16,
+  "latestVersion": "1.0.15",
+  "latestVersionCode": 17,
   "releaseDate": "2026-12-10",
-  "releaseNotes": "إصلاح مشكلة التحقق من التحديث التلقائي مع التحويل التلقائي للنسخة الكاملة، إصلاح كراش حفظ جهات الاتصال، وإضافة خانة الملاحظات للطالب",
+  "releaseNotes": "إصلاح مشكلة حفظ الملاحظات في قاعدة البيانات (ضمان إضافة عمود notes تلقائياً عند الترقية أو الاستعادة)",
   "fullApk": {
-    "fileName": "attendent_v1.0.14.apk",
-    "url": "https://github.com/abdallahashour98/attenedant-updata/releases/latest/download/attendent_v1.0.14.apk",
-    "sizeBytes": 78046879,
+    "fileName": "attendent_v1.0.15.apk",
+    "url": "https://github.com/abdallahashour98/attenedant-updata/releases/latest/download/attendent_v1.0.15.apk",
+    "sizeBytes": 78046883,
     "sizeFormatted": "74.43 MB",
-    "sha256": "1eef1f2fcc87e6d7ea4e6120cfbe33ba7e6f91cefb64dff3fe7acad82607e2ad"
+    "sha256": "ccd070f74e62bf423c3a06601a14b142f0139fbcff266b87829d259ade1e7a61"
   },
   "patches": []
 }
