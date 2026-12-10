@@ -1,14 +1,14 @@
 {
-  "latestVersion": "1.0.13",
-  "latestVersionCode": 15,
+  "latestVersion": "1.0.14",
+  "latestVersionCode": 16,
   "releaseDate": "2026-12-10",
-  "releaseNotes": "إصلاح مشكلة الكراش عند حفظ رقم الطالب أو ولي الأمر في جهات الاتصال، إضافة خانة ملاحظات لكل طالب في تفاصيل الطالب، وتحسينات في شاشة الحضور السريع والأداء",
+  "releaseNotes": "إصلاح مشكلة التحقق من التحديث التلقائي مع التحويل التلقائي للنسخة الكاملة، إصلاح كراش حفظ جهات الاتصال، وإضافة خانة الملاحظات للطالب",
   "fullApk": {
-    "fileName": "attendent_v1.0.13.apk",
-    "url": "https://github.com/abdallahashour98/attenedant-updata/releases/latest/download/attendent_v1.0.13.apk",
-    "sizeBytes": 78030495,
-    "sizeFormatted": "74.42 MB",
-    "sha256": "da49b900c69eb5fce5512f6b0b13731c58f748c6eb203d5e7ac4216bc85a9a97"
+    "fileName": "attendent_v1.0.14.apk",
+    "url": "https://github.com/abdallahashour98/attenedant-updata/releases/latest/download/attendent_v1.0.14.apk",
+    "sizeBytes": 78046879,
+    "sizeFormatted": "74.43 MB",
+    "sha256": "1eef1f2fcc87e6d7ea4e6120cfbe33ba7e6f91cefb64dff3fe7acad82607e2ad"
   },
   "patches": []
 }
