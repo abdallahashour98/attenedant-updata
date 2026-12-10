@@ -10,39 +10,5 @@
     "sizeFormatted": "74.42 MB",
     "sha256": "da49b900c69eb5fce5512f6b0b13731c58f748c6eb203d5e7ac4216bc85a9a97"
   },
-  "patches": [
-    {
-      "fromVersion": "1.0.10",
-      "fromVersionCode": 12,
-      "fileName": "patch_v1.0.10_to_v1.0.13.patch",
-      "url": "https://github.com/abdallahashour98/attenedant-updata/releases/latest/download/patch_v1.0.10_to_v1.0.13.patch",
-      "sizeBytes": 34070462,
-      "sizeFormatted": "32.49 MB",
-      "fromSha256": "eddd4752e968502d0ab53dfd57f8ff5d73c7134bdad913bd6b62b793144f9c45",
-      "patchSha256": "e516c804558b1fb7b9dd1d346d32e76e2f2e822ffe6e5380c0f7780c2e78d06c",
-      "targetSha256": "da49b900c69eb5fce5512f6b0b13731c58f748c6eb203d5e7ac4216bc85a9a97"
-    },
-    {
-      "fromVersion": "1.0.11",
-      "fromVersionCode": 13,
-      "fileName": "patch_v1.0.11_to_v1.0.13.patch",
-      "url": "https://github.com/abdallahashour98/attenedant-updata/releases/latest/download/patch_v1.0.11_to_v1.0.13.patch",
-      "sizeBytes": 34089258,
-      "sizeFormatted": "32.51 MB",
-      "fromSha256": "4d17db7ccb9c426ef3d541a0f2570cdc72e43c96dbc9cb2c79ba1bf0f79184ab",
-      "patchSha256": "0ef0e3de4a8306483df02927cc57cf3988ad4a108f2250e9a1168287a0836ab3",
-      "targetSha256": "da49b900c69eb5fce5512f6b0b13731c58f748c6eb203d5e7ac4216bc85a9a97"
-    },
-    {
-      "fromVersion": "1.0.12",
-      "fromVersionCode": 14,
-      "fileName": "patch_v1.0.12_to_v1.0.13.patch",
-      "url": "https://github.com/abdallahashour98/attenedant-updata/releases/latest/download/patch_v1.0.12_to_v1.0.13.patch",
-      "sizeBytes": 27887188,
-      "sizeFormatted": "26.60 MB",
-      "fromSha256": "da4e8d6a758792d7c9196cdd86e5a85544c2963242680362ead654d8ea0d9ee7",
-      "patchSha256": "76af92fbd4dd5cb2e032ab39f8930697b8e07e79512e1df9e9a2dedfc006931a",
-      "targetSha256": "da49b900c69eb5fce5512f6b0b13731c58f748c6eb203d5e7ac4216bc85a9a97"
-    }
-  ]
+  "patches": []
 }
