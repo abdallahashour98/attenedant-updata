@@ -1,48 +1,48 @@
 {
-  "latestVersion": "1.0.11",
-  "latestVersionCode": 13,
-  "releaseDate": "2026-10-03",
-  "releaseNotes": "Update Google Drive cloud backup, support contact, and general improvements",
+  "latestVersion": "1.0.13",
+  "latestVersionCode": 15,
+  "releaseDate": "2026-12-10",
+  "releaseNotes": "إصلاح مشكلة الكراش عند حفظ رقم الطالب أو ولي الأمر في جهات الاتصال، إضافة خانة ملاحظات لكل طالب في تفاصيل الطالب، وتحسينات في شاشة الحضور السريع والأداء",
   "fullApk": {
-    "fileName": "attendent_v1.0.11.apk",
-    "url": "https://github.com/abdallahashour98/attenedant-updata/releases/latest/download/attendent_v1.0.11.apk",
-    "sizeBytes": 77183723,
-    "sizeFormatted": "73.61 MB",
-    "sha256": "4d17db7ccb9c426ef3d541a0f2570cdc72e43c96dbc9cb2c79ba1bf0f79184ab"
+    "fileName": "attendent_v1.0.13.apk",
+    "url": "https://github.com/abdallahashour98/attenedant-updata/releases/latest/download/attendent_v1.0.13.apk",
+    "sizeBytes": 78030495,
+    "sizeFormatted": "74.42 MB",
+    "sha256": "da49b900c69eb5fce5512f6b0b13731c58f748c6eb203d5e7ac4216bc85a9a97"
   },
   "patches": [
     {
-      "fromVersion": "1.0.8",
-      "fromVersionCode": 10,
-      "fileName": "patch_v1.0.8_to_v1.0.11.patch",
-      "url": "https://github.com/abdallahashour98/attenedant-updata/releases/latest/download/patch_v1.0.8_to_v1.0.11.patch",
-      "sizeBytes": 31570105,
-      "sizeFormatted": "30.11 MB",
-      "fromSha256": "cb560aaefac4dbc569dc58cd5ab6a6ff01cfcd0adcf4aea686245ea7027ef253",
-      "patchSha256": "e0b401610d25260f717e4cda89c9b445e2361c081462db7564b65cbb04142c57",
-      "targetSha256": "4d17db7ccb9c426ef3d541a0f2570cdc72e43c96dbc9cb2c79ba1bf0f79184ab"
-    },
-    {
-      "fromVersion": "1.0.9",
-      "fromVersionCode": 11,
-      "fileName": "patch_v1.0.9_to_v1.0.11.patch",
-      "url": "https://github.com/abdallahashour98/attenedant-updata/releases/latest/download/patch_v1.0.9_to_v1.0.11.patch",
-      "sizeBytes": 31617233,
-      "sizeFormatted": "30.15 MB",
-      "fromSha256": "1ba0a0751d038c81404e6b45e1a800206c51ceaabce03a5b1ab0aeadf3a4ce7a",
-      "patchSha256": "453560484ce821d55a71bca6bb93d25578f9c7ed181a81164f30e74953cfc711",
-      "targetSha256": "4d17db7ccb9c426ef3d541a0f2570cdc72e43c96dbc9cb2c79ba1bf0f79184ab"
-    },
-    {
       "fromVersion": "1.0.10",
       "fromVersionCode": 12,
-      "fileName": "patch_v1.0.10_to_v1.0.11.patch",
-      "url": "https://github.com/abdallahashour98/attenedant-updata/releases/latest/download/patch_v1.0.10_to_v1.0.11.patch",
-      "sizeBytes": 31612064,
-      "sizeFormatted": "30.15 MB",
+      "fileName": "patch_v1.0.10_to_v1.0.13.patch",
+      "url": "https://github.com/abdallahashour98/attenedant-updata/releases/latest/download/patch_v1.0.10_to_v1.0.13.patch",
+      "sizeBytes": 34070462,
+      "sizeFormatted": "32.49 MB",
       "fromSha256": "eddd4752e968502d0ab53dfd57f8ff5d73c7134bdad913bd6b62b793144f9c45",
-      "patchSha256": "91f80c2f02badea473923984deb2f3e0cd0449b62cc33e3d6f1099667a53bf77",
-      "targetSha256": "4d17db7ccb9c426ef3d541a0f2570cdc72e43c96dbc9cb2c79ba1bf0f79184ab"
+      "patchSha256": "e516c804558b1fb7b9dd1d346d32e76e2f2e822ffe6e5380c0f7780c2e78d06c",
+      "targetSha256": "da49b900c69eb5fce5512f6b0b13731c58f748c6eb203d5e7ac4216bc85a9a97"
+    },
+    {
+      "fromVersion": "1.0.11",
+      "fromVersionCode": 13,
+      "fileName": "patch_v1.0.11_to_v1.0.13.patch",
+      "url": "https://github.com/abdallahashour98/attenedant-updata/releases/latest/download/patch_v1.0.11_to_v1.0.13.patch",
+      "sizeBytes": 34089258,
+      "sizeFormatted": "32.51 MB",
+      "fromSha256": "4d17db7ccb9c426ef3d541a0f2570cdc72e43c96dbc9cb2c79ba1bf0f79184ab",
+      "patchSha256": "0ef0e3de4a8306483df02927cc57cf3988ad4a108f2250e9a1168287a0836ab3",
+      "targetSha256": "da49b900c69eb5fce5512f6b0b13731c58f748c6eb203d5e7ac4216bc85a9a97"
+    },
+    {
+      "fromVersion": "1.0.12",
+      "fromVersionCode": 14,
+      "fileName": "patch_v1.0.12_to_v1.0.13.patch",
+      "url": "https://github.com/abdallahashour98/attenedant-updata/releases/latest/download/patch_v1.0.12_to_v1.0.13.patch",
+      "sizeBytes": 27887188,
+      "sizeFormatted": "26.60 MB",
+      "fromSha256": "da4e8d6a758792d7c9196cdd86e5a85544c2963242680362ead654d8ea0d9ee7",
+      "patchSha256": "76af92fbd4dd5cb2e032ab39f8930697b8e07e79512e1df9e9a2dedfc006931a",
+      "targetSha256": "da49b900c69eb5fce5512f6b0b13731c58f748c6eb203d5e7ac4216bc85a9a97"
     }
   ]
 }
