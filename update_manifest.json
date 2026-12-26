@@ -1,14 +1,14 @@
 {
-  "latestVersion": "1.0.16",
-  "latestVersionCode": 18,
-  "releaseDate": "2026-12-10",
-  "releaseNotes": "إصلاح حفظ وإغلاق ديلوج تعديل أرقام الطالب، إصلاح الديلوج المالي، ودعم الأرقام العربية في الحقول",
+  "latestVersion": "1.0.17",
+  "latestVersionCode": 19,
+  "releaseDate": "2026-12-26",
+  "releaseNotes": "إضافة أرشيف الغياب التلقائي للطلاب (افتراضي 3 حصص) مع تمييز المؤرشفين في البحث، إصلاح تسجيل الخروج التلقائي، وإصلاح تهييس البحث عند الرجوع",
   "fullApk": {
-    "fileName": "attendent_v1.0.16.apk",
-    "url": "https://github.com/abdallahashour98/attenedant-updata/releases/latest/download/attendent_v1.0.16.apk",
-    "sizeBytes": 78112415,
-    "sizeFormatted": "74.49 MB",
-    "sha256": "b3b93f1b005d66f9caafd9b6f1de98f952c72e8e8ba1bf841a09dd261a2a545c"
+    "fileName": "attendent_v1.0.17.apk",
+    "url": "https://github.com/abdallahashour98/attenedant-updata/releases/latest/download/attendent_v1.0.17.apk",
+    "sizeBytes": 78243555,
+    "sizeFormatted": "74.62 MB",
+    "sha256": "2db52745449de4e244c56e0dcd4accebbf80a4348df25da86099a28a223ad31f"
   },
   "patches": []
 }
